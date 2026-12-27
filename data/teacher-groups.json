@@ -1,11 +1,20 @@
 {
   "faculty": "КНиИТ",
   "source": "https://www.sgu.ru/schedule/knt",
-  "checked_at": "2026-12-26T21:46:23+00:00",
+  "checked_at": "2026-12-27T05:41:27+00:00",
   "groups_discovered": 42,
-  "groups_checked": 39,
+  "groups_checked": 30,
   "groups_failed": [
     "142",
+    "281",
+    "291",
+    "292",
+    "311",
+    "321",
+    "331",
+    "341",
+    "351",
+    "381",
     "481",
     "631"
   ],
@@ -14,7 +23,7 @@
       "group": "121",
       "url": "https://www.sgu.ru/schedule/knt/do/121",
       "source_updated": "11.12.2026",
-      "checked_at": "2026-12-26T21:46:06+00:00",
+      "checked_at": "2026-12-27T05:39:50+00:00",
       "lessons": [
         {
           "day": 0,
@@ -99,7 +108,7 @@
       "group": "131",
       "url": "https://www.sgu.ru/schedule/knt/do/131",
       "source_updated": "06.11.2026",
-      "checked_at": "2026-12-26T21:46:06+00:00",
+      "checked_at": "2026-12-27T05:39:50+00:00",
       "lessons": [
         {
           "day": 0,
@@ -195,7 +204,7 @@
       "group": "132",
       "url": "https://www.sgu.ru/schedule/knt/do/132",
       "source_updated": "06.11.2026",
-      "checked_at": "2026-12-26T21:46:06+00:00",
+      "checked_at": "2026-12-27T05:39:50+00:00",
       "lessons": [
         {
           "day": 0,
@@ -293,7 +302,7 @@
       "group": "141",
       "url": "https://www.sgu.ru/schedule/knt/do/141",
       "source_updated": "24.09.2026",
-      "checked_at": "2026-12-26T21:46:06+00:00",
+      "checked_at": "2026-12-27T05:39:50+00:00",
       "lessons": [
         {
           "day": 0,
@@ -367,7 +376,7 @@
       "group": "151",
       "url": "https://www.sgu.ru/schedule/knt/do/151",
       "source_updated": "28.09.2026",
-      "checked_at": "2026-12-26T21:46:09+00:00",
+      "checked_at": "2026-12-27T05:39:59+00:00",
       "lessons": [
         {
           "day": 0,
@@ -564,14 +573,14 @@
       "group": "171",
       "url": "https://www.sgu.ru/schedule/knt/do/171",
       "source_updated": "12.11.2026",
-      "checked_at": "2026-12-26T21:46:09+00:00",
+      "checked_at": "2026-12-27T05:39:59+00:00",
       "lessons": []
     },
     {
       "group": "173",
       "url": "https://www.sgu.ru/schedule/knt/do/173",
       "source_updated": "16.11.2026",
-      "checked_at": "2026-12-26T21:46:09+00:00",
+      "checked_at": "2026-12-27T05:39:59+00:00",
       "lessons": [
         {
           "day": 0,
@@ -590,14 +599,14 @@
       "group": "174",
       "url": "https://www.sgu.ru/schedule/knt/do/174",
       "source_updated": "23.09.2026",
-      "checked_at": "2026-12-26T21:46:09+00:00",
+      "checked_at": "2026-12-27T05:39:59+00:00",
       "lessons": []
     },
     {
       "group": "181",
       "url": "https://www.sgu.ru/schedule/knt/do/181",
       "source_updated": "19.11.2026",
-      "checked_at": "2026-12-26T21:46:09+00:00",
+      "checked_at": "2026-12-27T05:39:59+00:00",
       "lessons": [
         {
           "day": 1,
@@ -737,28 +746,28 @@
       "group": "191",
       "url": "https://www.sgu.ru/schedule/knt/do/191",
       "source_updated": "28.10.2026",
-      "checked_at": "2026-12-26T21:46:10+00:00",
+      "checked_at": "2026-12-27T05:40:08+00:00",
       "lessons": []
     },
     {
       "group": "192",
       "url": "https://www.sgu.ru/schedule/knt/do/192",
       "source_updated": "28.10.2026",
-      "checked_at": "2026-12-26T21:46:11+00:00",
+      "checked_at": "2026-12-27T05:40:08+00:00",
       "lessons": []
     },
     {
       "group": "194",
       "url": "https://www.sgu.ru/schedule/knt/do/194",
       "source_updated": "28.10.2026",
-      "checked_at": "2026-12-26T21:46:11+00:00",
+      "checked_at": "2026-12-27T05:40:09+00:00",
       "lessons": []
     },
     {
       "group": "211",
       "url": "https://www.sgu.ru/schedule/knt/do/211",
       "source_updated": "18.09.2026",
-      "checked_at": "2026-12-26T21:46:11+00:00",
+      "checked_at": "2026-12-27T05:40:09+00:00",
       "lessons": [
         {
           "day": 0,
@@ -832,7 +841,7 @@
       "group": "221",
       "url": "https://www.sgu.ru/schedule/knt/do/221",
       "source_updated": "08.09.2026",
-      "checked_at": "2026-12-26T21:46:11+00:00",
+      "checked_at": "2026-12-27T05:40:08+00:00",
       "lessons": [
         {
           "day": 1,
@@ -895,7 +904,7 @@
       "group": "231",
       "url": "https://www.sgu.ru/schedule/knt/do/231",
       "source_updated": "07.10.2026",
-      "checked_at": "2026-12-26T21:46:13+00:00",
+      "checked_at": "2026-12-27T05:40:21+00:00",
       "lessons": [
         {
           "day": 0,
@@ -973,7 +982,7 @@
       "group": "241",
       "url": "https://www.sgu.ru/schedule/knt/do/241",
       "source_updated": "30.09.2026",
-      "checked_at": "2026-12-26T21:46:13+00:00",
+      "checked_at": "2026-12-27T05:40:22+00:00",
       "lessons": [
         {
           "day": 1,
@@ -1036,7 +1045,7 @@
       "group": "251",
       "url": "https://www.sgu.ru/schedule/knt/do/251",
       "source_updated": "30.09.2026",
-      "checked_at": "2026-12-26T21:46:13+00:00",
+      "checked_at": "2026-12-27T05:40:22+00:00",
       "lessons": [
         {
           "day": 0,
@@ -1150,21 +1159,21 @@
       "group": "271",
       "url": "https://www.sgu.ru/schedule/knt/do/271",
       "source_updated": "11.11.2026",
-      "checked_at": "2026-12-26T21:46:13+00:00",
+      "checked_at": "2026-12-27T05:40:22+00:00",
       "lessons": []
     },
     {
       "group": "272",
       "url": "https://www.sgu.ru/schedule/knt/do/272",
       "source_updated": "16.11.2026",
-      "checked_at": "2026-12-26T21:46:13+00:00",
+      "checked_at": "2026-12-27T05:40:23+00:00",
       "lessons": []
     },
     {
       "group": "273",
       "url": "https://www.sgu.ru/schedule/knt/do/273",
       "source_updated": "13.11.2026",
-      "checked_at": "2026-12-26T21:46:15+00:00",
+      "checked_at": "2026-12-27T05:40:39+00:00",
       "lessons": []
     },
     {
@@ -1678,28 +1687,28 @@
       "group": "391",
       "url": "https://www.sgu.ru/schedule/knt/do/391",
       "source_updated": "28.10.2026",
-      "checked_at": "2026-12-26T21:46:19+00:00",
+      "checked_at": "2026-12-27T05:41:10+00:00",
       "lessons": []
     },
     {
       "group": "392",
       "url": "https://www.sgu.ru/schedule/knt/do/392",
       "source_updated": "03.03.2026",
-      "checked_at": "2026-12-26T21:46:19+00:00",
+      "checked_at": "2026-12-27T05:41:10+00:00",
       "lessons": []
     },
     {
       "group": "393",
       "url": "https://www.sgu.ru/schedule/knt/do/393",
       "source_updated": "03.03.2026",
-      "checked_at": "2026-12-26T21:46:20+00:00",
+      "checked_at": "2026-12-27T05:41:10+00:00",
       "lessons": []
     },
     {
       "group": "411",
       "url": "https://www.sgu.ru/schedule/knt/do/411",
       "source_updated": "24.12.2026",
-      "checked_at": "2026-12-26T21:46:20+00:00",
+      "checked_at": "2026-12-27T05:41:10+00:00",
       "lessons": [
         {
           "day": 2,
@@ -1729,7 +1738,7 @@
       "group": "421",
       "url": "https://www.sgu.ru/schedule/knt/do/421",
       "source_updated": "22.12.2026",
-      "checked_at": "2026-12-26T21:46:20+00:00",
+      "checked_at": "2026-12-27T05:41:11+00:00",
       "lessons": [
         {
           "day": 2,
@@ -1759,7 +1768,7 @@
       "group": "431",
       "url": "https://www.sgu.ru/schedule/knt/do/431",
       "source_updated": "07.10.2026",
-      "checked_at": "2026-12-26T21:46:21+00:00",
+      "checked_at": "2026-12-27T05:41:19+00:00",
       "lessons": [
         {
           "day": 2,
@@ -1811,7 +1820,7 @@
       "group": "441",
       "url": "https://www.sgu.ru/schedule/knt/do/441",
       "source_updated": "24.12.2026",
-      "checked_at": "2026-12-26T21:46:21+00:00",
+      "checked_at": "2026-12-27T05:41:19+00:00",
       "lessons": [
         {
           "day": 2,
@@ -1841,7 +1850,7 @@
       "group": "451",
       "url": "https://www.sgu.ru/schedule/knt/do/451",
       "source_updated": "24.12.2026",
-      "checked_at": "2026-12-26T21:46:22+00:00",
+      "checked_at": "2026-12-27T05:41:19+00:00",
       "lessons": [
         {
           "day": 2,
@@ -1871,14 +1880,14 @@
       "group": "494",
       "url": "https://www.sgu.ru/schedule/knt/do/494",
       "source_updated": "03.03.2026",
-      "checked_at": "2026-12-26T21:46:22+00:00",
+      "checked_at": "2026-12-27T05:41:20+00:00",
       "lessons": []
     },
     {
       "group": "531",
       "url": "https://www.sgu.ru/schedule/knt/do/531",
       "source_updated": "07.10.2026",
-      "checked_at": "2026-12-26T21:46:23+00:00",
+      "checked_at": "2026-12-27T05:41:27+00:00",
       "lessons": []
     }
   ]
